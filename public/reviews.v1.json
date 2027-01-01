@@ -1,6 +1,6 @@
 {
   "schema_version": "reviews.v1",
-  "generated_at": "2026-12-01T16:14:08.486Z",
+  "generated_at": "2027-01-01T07:08:16.077Z",
   "timezone": "Europe/Minsk",
   "sources": {
     "yandex": {
@@ -9,31 +9,52 @@
     }
   },
   "stats": {
-    "total": 54,
-    "yandex": 54,
+    "total": 55,
+    "yandex": 55,
     "with_photos": 19
   },
   "reviews": [
     {
       "source": "yandex",
       "source_place_id": "160356850970",
-      "source_review_id": "fp_cb518672c1f4af52999e1d5df769b50d0e9bc45a110ec625adc353e3b0087cc4",
+      "source_review_id": "fp_916ec202197dfe98edc39454634e0f70b5959cf89a074ed318b577a066fcc3ed",
+      "author": {
+        "name": "Влад С.",
+        "avatar_url": null,
+        "profile_url": "https://yandex.by/maps/user/uf9qrg74vtkdhuw81m8wyz1a94"
+      },
+      "rating": 5,
+      "text": "Все понравилось Отдельное спасибо Елене за организацию отдыха в Китае на острове Хайнань",
+      "published_at_text": "11 декабря 2026",
+      "published_at": "2026-12-11",
+      "published_at_is_approximate": false,
+      "date_precision": "exact",
+      "first_seen_at": "2027-01-01T07:08:16.077Z",
+      "last_seen_at": "2027-01-01T07:08:16.077Z",
+      "source_url": "https://yandex.by/maps/org/loft_trevel/160356850970/reviews/?ll=27.518730%2C53.908686&z=17",
+      "photos": [],
+      "content_hash": "b145c34cf3c261d030a52a06d0ca66d876731a5d44a4a9d1e89c0b95d72881e6"
+    },
+    {
+      "source": "yandex",
+      "source_place_id": "160356850970",
+      "source_review_id": "fp_75077ff97181d5b8ea946c9da95f3c12dc51d5d8513918ebfd62389e266f24d9",
       "author": {
         "name": "Дарья А.",
         "avatar_url": null,
         "profile_url": "https://yandex.by/maps/user/2dxncc5zh511x8c04qxxvfnpdw"
       },
       "rating": 5,
-      "text": "Благодарю менеджера Елену за подбор тура во Вьетнам. Ответила на все волнующие вопросы и помогла выбрать отличный вариант в пределах бюджета.…",
-      "published_at_text": "31 августа",
+      "text": "Благодарю менеджера Елену за подбор тура во Вьетнам. Ответила на все волнующие вопросы и помогла выбрать отличный вариант в пределах бюджета. Отдыхали в Камрани в отеле Amiana Resort 7 ночей. Нам всё очень понравилось! Особенно остались в восторге от территории отеля и природы 🙏🏻 Будем обращаться к вам ещё)",
+      "published_at_text": "31 августа 2026",
       "published_at": "2026-08-31",
       "published_at_is_approximate": false,
       "date_precision": "exact",
-      "first_seen_at": "2026-09-23T04:53:16.386Z",
-      "last_seen_at": "2026-12-01T16:14:08.486Z",
+      "first_seen_at": "2027-01-01T07:08:16.077Z",
+      "last_seen_at": "2027-01-01T07:08:16.077Z",
       "source_url": "https://yandex.by/maps/org/loft_trevel/160356850970/reviews/?ll=27.518730%2C53.908686&z=17",
       "photos": [],
-      "content_hash": "bbaa01e66a30e68cbedfe82593739efe4f44e59a6cb5af57f0c3313c0b43a1f8"
+      "content_hash": "82de22b8412588644934ecc7b21b3e1544e8ab6b6740169563e630a4cbdb7a2e"
     },
     {
       "source": "yandex",
@@ -46,12 +67,12 @@
       },
       "rating": 5,
       "text": "Огромное спасибо Loft Travel и в частности Елене за организацию отдыха. Елена помогала на каждом этапе, учитывала все пожелания и отвечала на все вопросы Обязательно обратимся ещё раз и будем рекомендовать друзьям!",
-      "published_at_text": "30 августа",
+      "published_at_text": "30 августа 2026",
       "published_at": "2026-08-30",
       "published_at_is_approximate": false,
       "date_precision": "exact",
       "first_seen_at": "2026-08-31T00:27:15.388Z",
-      "last_seen_at": "2026-12-01T16:14:08.486Z",
+      "last_seen_at": "2027-01-01T07:08:16.077Z",
       "source_url": "https://yandex.by/maps/org/loft_trevel/160356850970/reviews/?ll=27.518730%2C53.908686&z=17",
       "photos": [],
       "content_hash": "aa55d982ecd7fadf635148de308d57170b1d99b8f406868294baef420798f176"
@@ -67,12 +88,12 @@
       },
       "rating": 5,
       "text": "Хотим выразить огромную благодарность за отличную работу менеджера Виктории. Спасибо за внимательность, скурпулезность, ответственность, понимание и помощь в подборе тура и дальнейшем сопровождении!!!!",
-      "published_at_text": "7 августа",
+      "published_at_text": "7 августа 2026",
       "published_at": "2026-08-07",
       "published_at_is_approximate": false,
       "date_precision": "exact",
       "first_seen_at": "2026-08-15T16:59:30.205Z",
-      "last_seen_at": "2026-12-01T16:14:08.486Z",
+      "last_seen_at": "2027-01-01T07:08:16.077Z",
       "source_url": "https://yandex.by/maps/org/loft_trevel/160356850970/reviews/?ll=27.518730%2C53.908686&z=17",
       "photos": [],
       "content_hash": "76e6c8208498d89b4eea5579a8a9600c6acd0af2b02867335ed890ea9539d817"
@@ -88,12 +109,12 @@
       },
       "rating": 5,
       "text": "Огромное спасибо команде турагентства LoftTravel за очередной наш незабываемый отдых. Мы с вами уже наверное третий год работаем и ни разу я не пожалела,что когда-то обратилась именно к Вам ❤️! Это настоящие профессионалы своего дела: подскажут, расскажут, опишут и покажут🌅🏖️☀️. Особая благодарность менеджеру Елене за чуткость и внимание к нашим пожеланиям, за оперативность и коммуникабельность 🌷. Обязательно вернёмся за следующим туром😉. Рекомендую всем, кто ценит свое время и нервы. 10 из 10!🔥🔥🔥",
-      "published_at_text": "6 июля",
+      "published_at_text": "6 июля 2026",
       "published_at": "2026-07-06",
       "published_at_is_approximate": false,
       "date_precision": "exact",
       "first_seen_at": "2026-09-30T05:42:38.326Z",
-      "last_seen_at": "2026-12-01T16:14:08.486Z",
+      "last_seen_at": "2027-01-01T07:08:16.077Z",
       "source_url": "https://yandex.by/maps/org/loft_trevel/160356850970/reviews/?ll=27.518730%2C53.908686&z=17",
       "photos": [
         {
@@ -142,12 +163,12 @@
       },
       "rating": 5,
       "text": "Обратилась за подбором тура к менеджеру Елене. И с этого момента случился полный мэтч с менеджером. У меня не получалось определиться с направлением отдыха, но Елена настолько профессионально, качественно, тактично, с разъяснением многих вопросов от меня,…",
-      "published_at_text": "6 июля",
+      "published_at_text": "6 июля 2026",
       "published_at": "2026-07-06",
       "published_at_is_approximate": false,
       "date_precision": "exact",
       "first_seen_at": "2026-12-01T16:14:08.486Z",
-      "last_seen_at": "2026-12-01T16:14:08.486Z",
+      "last_seen_at": "2027-01-01T07:08:16.077Z",
       "source_url": "https://yandex.by/maps/org/loft_trevel/160356850970/reviews/?ll=27.518730%2C53.908686&z=17",
       "photos": [],
       "content_hash": "3817193bb8dbc2cc83898ce554435f11577f9e50b97cb9e2c50a047b8d9678c2"
@@ -163,12 +184,12 @@
       },
       "rating": 5,
       "text": "Отличное агентство, летали с ними в ОАЭ. Опыт наипрекраснейший - все пожелания были учтены, агент отвечала на все вопросы, была с если на связи на всех этапах. Другие путешествия- только с ними ❤️",
-      "published_at_text": "5 июля",
+      "published_at_text": "5 июля 2026",
       "published_at": "2026-07-05",
       "published_at_is_approximate": false,
       "date_precision": "exact",
       "first_seen_at": "2026-08-15T16:59:30.205Z",
-      "last_seen_at": "2026-12-01T16:14:08.486Z",
+      "last_seen_at": "2027-01-01T07:08:16.077Z",
       "source_url": "https://yandex.by/maps/org/loft_trevel/160356850970/reviews/?ll=27.518730%2C53.908686&z=17",
       "photos": [],
       "content_hash": "fc1ca1d55bfd602bf8dd71fd94a7453b5f395507f0f1547a158d02af6e88e135"
@@ -184,12 +205,12 @@
       },
       "rating": 5,
       "text": "Ездим с Лофт трэвел уже не первый раз. Все четко, туры подбирают под запрос туристов с учётом всех хотелок, отели проверенные, менеджеры знающие свою работу. А Инстаграм как ведут)) Очень полезный контент там. В общем мои искренние рекомендации Лофт трэвел",
-      "published_at_text": "6 июля",
+      "published_at_text": "6 июля 2026",
       "published_at": "2026-07-05",
       "published_at_is_approximate": false,
       "date_precision": "exact",
       "first_seen_at": "2026-08-15T16:59:30.205Z",
-      "last_seen_at": "2026-12-01T16:14:08.486Z",
+      "last_seen_at": "2027-01-01T07:08:16.077Z",
       "source_url": "https://yandex.by/maps/org/loft_trevel/160356850970/reviews/?ll=27.518730%2C53.908686&z=17",
       "photos": [],
       "content_hash": "b4bee760db1c4689f61c0e1cf4946a5d0c17068e742b729a9ecfa8c132459806"
@@ -205,12 +226,12 @@
       },
       "rating": 5,
       "text": "Очередной раз спасибо вам за организацию отдыха. Без нюансов, без проблем и с самым классным настроением мы отдыхали. Китай, март 2026…",
-      "published_at_text": "5 июля",
+      "published_at_text": "5 июля 2026",
       "published_at": "2026-07-05",
       "published_at_is_approximate": false,
       "date_precision": "exact",
       "first_seen_at": "2026-09-19T04:45:35.463Z",
-      "last_seen_at": "2026-12-01T16:14:08.486Z",
+      "last_seen_at": "2027-01-01T07:08:16.077Z",
       "source_url": "https://yandex.by/maps/org/loft_trevel/160356850970/reviews/?ll=27.518730%2C53.908686&z=17",
       "photos": [
         {
@@ -259,12 +280,12 @@
       },
       "rating": 5,
       "text": "Выражаю слова благодарности агентству Loft Trevel. Очень приятная и доброжелательная атмосфера. Ирина помогла подобрать подходящий вариант тура и обратить внимание на все нюансы при выборе. В итоге мы получили то путешествие, о котором казалось даже не мечтали 🏝️☺️🔥",
-      "published_at_text": "3 июля",
+      "published_at_text": "3 июля 2026",
       "published_at": "2026-07-03",
       "published_at_is_approximate": false,
       "date_precision": "exact",
       "first_seen_at": "2026-08-15T16:59:30.205Z",
-      "last_seen_at": "2026-12-01T16:14:08.486Z",
+      "last_seen_at": "2027-01-01T07:08:16.077Z",
       "source_url": "https://yandex.by/maps/org/loft_trevel/160356850970/reviews/?ll=27.518730%2C53.908686&z=17",
       "photos": [],
       "content_hash": "5f07158d80e2f7f6a7addd1ff7a5c3565c9d6b4107b5215da136d4e26a9e454c"
@@ -280,12 +301,12 @@
       },
       "rating": 5,
       "text": "Пользуюсь сервисом уже раза 4. Всегда без проблем! Турагент на связи. Всегда интересуются, как и что у нас. Однозначно рекомендую!",
-      "published_at_text": "2 июля",
+      "published_at_text": "2 июля 2026",
       "published_at": "2026-07-02",
       "published_at_is_approximate": false,
       "date_precision": "exact",
       "first_seen_at": "2026-08-15T16:59:30.205Z",
-      "last_seen_at": "2026-12-01T16:14:08.486Z",
+      "last_seen_at": "2027-01-01T07:08:16.077Z",
       "source_url": "https://yandex.by/maps/org/loft_trevel/160356850970/reviews/?ll=27.518730%2C53.908686&z=17",
       "photos": [],
       "content_hash": "47efb3cbe04b0750d55054c866017772d75d314346a5c5a51d69faa746690445"
@@ -301,12 +322,12 @@
       },
       "rating": 5,
       "text": "Искренне благодарна Лофт трэвел за наши путешествия, в особенности Виктории. Дважды летали на прекрасный отдых, учитывались все пожелания, всегда получала ответы на все вопросы. Огромное спасибо! процветания Лофт-трэвел и хороших клиентов!",
-      "published_at_text": "2 июля",
+      "published_at_text": "2 июля 2026",
       "published_at": "2026-07-02",
       "published_at_is_approximate": false,
       "date_precision": "exact",
       "first_seen_at": "2026-08-15T16:59:30.205Z",
-      "last_seen_at": "2026-12-01T16:14:08.486Z",
+      "last_seen_at": "2027-01-01T07:08:16.077Z",
       "source_url": "https://yandex.by/maps/org/loft_trevel/160356850970/reviews/?ll=27.518730%2C53.908686&z=17",
       "photos": [
         {
@@ -331,23 +352,23 @@
     {
       "source": "yandex",
       "source_place_id": "160356850970",
-      "source_review_id": "fp_3aca212032376506eb8e2614e89ebe59c39d3e55e2ab2f3323cd6448c78df689",
+      "source_review_id": "fp_d376dce16a54d150cb25f4a650a305f2f59e85022f9a13b4ee837c1fd537fcc9",
       "author": {
         "name": "KANSTANTSIN S.",
         "avatar_url": null,
         "profile_url": "https://yandex.by/maps/user/ea2kganr18t3xd6qf1z47bmzw0"
       },
       "rating": 5,
-      "text": "Остались очень довольны работой турагентства. Отдельно хочется поблагодарить менеджера Викторию за внимательное отношение, доброжелательность и профессионализм. Она помогла подобрать подходящий вариант, подробно ответила на все вопросы и всегда была на связи. Благодаря такой поддержке всё прошло спокойно и комфортно. Спасибо за отличный сервис и приятные впечатления!",
-      "published_at_text": "30 июня",
+      "text": "Остались очень довольны работой турагентства. Отдельно хочется поблагодарить менеджера Викторию за внимательное отношение, доброжелательность и профессионализм. Она помогла подобрать подходящий вариант, подробно ответила на все вопросы и всегда была на…",
+      "published_at_text": "30 июня 2026",
       "published_at": "2026-06-30",
       "published_at_is_approximate": false,
       "date_precision": "exact",
-      "first_seen_at": "2026-09-25T05:06:08.565Z",
-      "last_seen_at": "2026-12-01T16:14:08.486Z",
+      "first_seen_at": "2027-01-01T07:08:16.077Z",
+      "last_seen_at": "2027-01-01T07:08:16.077Z",
       "source_url": "https://yandex.by/maps/org/loft_trevel/160356850970/reviews/?ll=27.518730%2C53.908686&z=17",
       "photos": [],
-      "content_hash": "590fa04f559a345ef6b77f74781a3b02e8d925a13a24e19251152142701b9809"
+      "content_hash": "f638d5f4f9a4b01ac3cd5e69c9d8feb7969c3d140c163cabd529cbaadfdeae92"
     },
     {
       "source": "yandex",
@@ -360,12 +381,12 @@
       },
       "rating": 5,
       "text": "Хочу выразить благодарность Loft Travel и отдельно менеджеру Елене , которая максимально быстро подобрала тур под наши запросы и всегда была на связи. Отдыхали в Турции отель Lonicera Resort & Spa . Отличный вариант для семейного отдыха. Рекомендую Loft Travel! Смело обращайтесь!",
-      "published_at_text": "30 июня",
+      "published_at_text": "30 июня 2026",
       "published_at": "2026-06-30",
       "published_at_is_approximate": false,
       "date_precision": "exact",
       "first_seen_at": "2026-08-15T16:59:30.205Z",
-      "last_seen_at": "2026-12-01T16:14:08.486Z",
+      "last_seen_at": "2027-01-01T07:08:16.077Z",
       "source_url": "https://yandex.by/maps/org/loft_trevel/160356850970/reviews/?ll=27.518730%2C53.908686&z=17",
       "photos": [
         {
@@ -398,23 +419,23 @@
     {
       "source": "yandex",
       "source_place_id": "160356850970",
-      "source_review_id": "fp_116e6415482efbc918e55300de4fee108c2597b33514f9cc4ea10b9b207fc07e",
+      "source_review_id": "fp_3719f6501c6e7427404de91d067077a30b7b347223d4eef9c9bca34cec75551d",
       "author": {
         "name": "Влада Сальникова",
         "avatar_url": null,
         "profile_url": "https://yandex.by/maps/user/mrw700hx0qftbqe5xhdzf6hw4m"
       },
       "rating": 5,
-      "text": "Опыт взаимодействия с турагентствами у меня небольшой, но Лофт Трэвел однозначно сделали все, чтобы быть первыми в моем личном рейтинге! Подробно рассказывают про каждое направление и дают на него подборку туров под запрашиваемую стоимость, знают про каждый…",
-      "published_at_text": "28 июня",
+      "text": "Опыт взаимодействия с турагентствами у меня небольшой, но Лофт Трэвел однозначно сделали все, чтобы быть первыми в моем личном рейтинге! Подробно рассказывают про каждое направление и дают на него подборку туров под запрашиваемую стоимость, знают про каждый отель, который предлагают, и максимально компетентны по иным вопросам. Отдельное спасибо менеджеру Елене, пришлось менять направление, когда уже все было оформлено и частично оплачено, и Елена очень терпеливо помогала выбрать новое, решила все вопросы по возврату средств, очень спокойно и вежливо ответила на миллионы возникших вопросов! 100 баллов из 10!!",
+      "published_at_text": "28 июня 2026",
       "published_at": "2026-06-28",
       "published_at_is_approximate": false,
       "date_precision": "exact",
-      "first_seen_at": "2026-12-01T16:14:08.486Z",
-      "last_seen_at": "2026-12-01T16:14:08.486Z",
+      "first_seen_at": "2027-01-01T07:08:16.077Z",
+      "last_seen_at": "2027-01-01T07:08:16.077Z",
       "source_url": "https://yandex.by/maps/org/loft_trevel/160356850970/reviews/?ll=27.518730%2C53.908686&z=17",
       "photos": [],
-      "content_hash": "357b028d8c9d955bed56deb1588617454dc16e5558694931769e8c506158c528"
+      "content_hash": "88da5d33612b3d49334475af6c68d53ab66be6e0151f9481c5b0f860b18e9499"
     },
     {
       "source": "yandex",
@@ -427,12 +448,12 @@
       },
       "rating": 5,
       "text": "Доверились Ирине организовать нам тур во Вьетнам (Нячанг). Всё четко, были рекомендованы лучшие из отелей под наши запросы. Всегда на связи, готова ответить на любой (даже возможно глупенький) вопрос 🌸 Чувствуется вовлеченность и желание организовать отдых максимально комфортно и незабываемо. Однозначно рекомендуем!",
-      "published_at_text": "25 июня",
+      "published_at_text": "25 июня 2026",
       "published_at": "2026-06-25",
       "published_at_is_approximate": false,
       "date_precision": "exact",
       "first_seen_at": "2026-08-15T16:59:30.205Z",
-      "last_seen_at": "2026-12-01T16:14:08.486Z",
+      "last_seen_at": "2027-01-01T07:08:16.077Z",
       "source_url": "https://yandex.by/maps/org/loft_trevel/160356850970/reviews/?ll=27.518730%2C53.908686&z=17",
       "photos": [
         {
@@ -473,41 +494,20 @@
     {
       "source": "yandex",
       "source_place_id": "160356850970",
-      "source_review_id": "fp_4a71575e7cbee8290fc06f4ae3c16f8719d911a74c9c88411199aa4981ae665a",
-      "author": {
-        "name": "zhyzhella23",
-        "avatar_url": null,
-        "profile_url": "https://yandex.by/maps/user/74eckh56vv0rzt20czvcxjd3n0"
-      },
-      "rating": 5,
-      "text": "Здравствуйте!!! Второй раз уже летаем с этим турагенством и оба раза отдых на высоте. Подбирают тур чётко по желанию. Отвечают на все вопросы в любое время. Находятся всегда на связи и готовы помочь в любой ситуации. Лофт тревел - вы лучшие!!! Особая благодарность Ирине…",
-      "published_at_text": "22 июня",
-      "published_at": "2026-06-22",
-      "published_at_is_approximate": false,
-      "date_precision": "exact",
-      "first_seen_at": "2026-09-19T04:45:35.463Z",
-      "last_seen_at": "2026-12-01T16:14:08.486Z",
-      "source_url": "https://yandex.by/maps/org/loft_trevel/160356850970/reviews/?ll=27.518730%2C53.908686&z=17",
-      "photos": [],
-      "content_hash": "af1e9b40dc50b762a2cf0c8d95c6d4aabe8408da1b39af3f61547aec4419a57e"
-    },
-    {
-      "source": "yandex",
-      "source_place_id": "160356850970",
-      "source_review_id": "fp_61b2e42e39e4470b8785d5d48868f61de563ba0223b7d7142f4bb40a24366db6",
+      "source_review_id": "fp_88ddfe3bb8d6e47823d38e452eee5d0faddf264d1b01441c3b32ef2c34707b85",
       "author": {
         "name": "Катерина Егорова",
         "avatar_url": null,
         "profile_url": "https://yandex.by/maps/user/j24qxmqxjdpxjhd13xw4hm90mc"
       },
       "rating": 5,
-      "text": "Летала на Шри-Ланку через Лофт Трэвел. Помогли с выбором размещения с учетом запроса, а это очень важно. В итоге океан через дорогу, фруктовая лавка за углом и, конечно, ланкийский красный ром🤩 Особенно порадовало сопровождение с момента запроса и до возвращения. И на электронную визу продиктовали как заполнить, чтобы в аэропорту на месте дороже не платить. Благодарю за нашу ланкийскую сказку🤗",
-      "published_at_text": "22 июня",
+      "text": "Летала на Шри-Ланку через Лофт Трэвел. Помогли с выбором размещения с учетом запроса, а это очень важно. В итоге океан через дорогу, фруктовая лавка за углом и, конечно, ланкийский красный ром🤩 Особенно порадовало сопровождение с момента запроса и до…",
+      "published_at_text": "22 июня 2026",
       "published_at": "2026-06-22",
       "published_at_is_approximate": false,
       "date_precision": "exact",
-      "first_seen_at": "2026-09-19T04:45:35.463Z",
-      "last_seen_at": "2026-12-01T16:14:08.486Z",
+      "first_seen_at": "2027-01-01T07:08:16.077Z",
+      "last_seen_at": "2027-01-01T07:08:16.077Z",
       "source_url": "https://yandex.by/maps/org/loft_trevel/160356850970/reviews/?ll=27.518730%2C53.908686&z=17",
       "photos": [
         {
@@ -535,7 +535,28 @@
           "mime_type": "image/webp"
         }
       ],
-      "content_hash": "c388616d685f8f5c85edd8d4f30fae7f6ea7ce8d23566f5f2496c7cbdbb96733"
+      "content_hash": "ef0c0bd561bf331773681380278b5f77dd398a5e32993d334bc5539eef5675fd"
+    },
+    {
+      "source": "yandex",
+      "source_place_id": "160356850970",
+      "source_review_id": "fp_8e1a2cf2a0f85de87591ca62eb4747ec178fcf1d6e57096f1a9303ff8e51d0fe",
+      "author": {
+        "name": "zhyzhella23",
+        "avatar_url": null,
+        "profile_url": "https://yandex.by/maps/user/74eckh56vv0rzt20czvcxjd3n0"
+      },
+      "rating": 5,
+      "text": "Здравствуйте!!! Второй раз уже летаем с этим турагенством и оба раза отдых на высоте. Подбирают тур чётко по желанию. Отвечают на все вопросы в любое время. Находятся всегда на связи и готовы помочь в любой ситуации. Лофт тревел - вы лучшие!!! Особая благодарность Ирине, которая помогла уже дважды выбрать нам тур!!! Однозначно рекомендуем!!!",
+      "published_at_text": "22 июня 2026",
+      "published_at": "2026-06-22",
+      "published_at_is_approximate": false,
+      "date_precision": "exact",
+      "first_seen_at": "2027-01-01T07:08:16.077Z",
+      "last_seen_at": "2027-01-01T07:08:16.077Z",
+      "source_url": "https://yandex.by/maps/org/loft_trevel/160356850970/reviews/?ll=27.518730%2C53.908686&z=17",
+      "photos": [],
+      "content_hash": "a022d8a7c93fdcc4b0af5934309905538258b7de8b4c8c18a8a57b62d72964bb"
     },
     {
       "source": "yandex",
@@ -548,12 +569,12 @@
       },
       "rating": 5,
       "text": "Хотим выразить благодарность агентству Лофт-Тревел, в особенности менеджеру Виктории Климович за скурпулезную, внимательную, детальную и очень индивидуальную и максимально деликатную работу по подбору тура! Услугами агентства пользуемся уже второй год и всегда можем быть спокойны за максимальный комфорт во время отдыха. Виктория ВСЕГДА на связи,в любой ситуации,все вопросы решает очень быстро и в интересах клиента.",
-      "published_at_text": "21 июня",
+      "published_at_text": "21 июня 2026",
       "published_at": "2026-06-21",
       "published_at_is_approximate": false,
       "date_precision": "exact",
       "first_seen_at": "2026-12-01T16:14:08.486Z",
-      "last_seen_at": "2026-12-01T16:14:08.486Z",
+      "last_seen_at": "2027-01-01T07:08:16.077Z",
       "source_url": "https://yandex.by/maps/org/loft_trevel/160356850970/reviews/?ll=27.518730%2C53.908686&z=17",
       "photos": [
         {
@@ -594,12 +615,12 @@
       },
       "rating": 5,
       "text": "Если брать тур, то только в Лофт Трэвел! Все всегда будет так, как вы хотите, учтут ваши пожелания, подскажут по всем нюансам и всегда можно быть спокойным за свой отдых! Отдельное спасибо менеджеру Виктории, всегда ищет только лучшие варианты!",
-      "published_at_text": "19 июня",
+      "published_at_text": "19 июня 2026",
       "published_at": "2026-06-19",
       "published_at_is_approximate": false,
       "date_precision": "exact",
       "first_seen_at": "2026-08-15T16:59:30.205Z",
-      "last_seen_at": "2026-12-01T16:14:08.486Z",
+      "last_seen_at": "2027-01-01T07:08:16.077Z",
       "source_url": "https://yandex.by/maps/org/loft_trevel/160356850970/reviews/?ll=27.518730%2C53.908686&z=17",
       "photos": [
         {
@@ -632,12 +653,12 @@
       },
       "rating": 5,
       "text": "Отличный сервис и понимающие сотрудники ! В 23 году ездили с мужем в свадебное путешествие в Египет. Оформление и передача документов точно в срок, сам отдых отличный! Учли все наши пожелания! Спасибо!",
-      "published_at_text": "18 июня",
+      "published_at_text": "18 июня 2026",
       "published_at": "2026-06-18",
       "published_at_is_approximate": false,
       "date_precision": "exact",
       "first_seen_at": "2026-08-15T16:59:30.205Z",
-      "last_seen_at": "2026-12-01T16:14:08.486Z",
+      "last_seen_at": "2027-01-01T07:08:16.077Z",
       "source_url": "https://yandex.by/maps/org/loft_trevel/160356850970/reviews/?ll=27.518730%2C53.908686&z=17",
       "photos": [],
       "content_hash": "80a7249033cb5bef8073a2ab719e6f354c06ec404233a1f30c3c016e55529197"
@@ -653,12 +674,12 @@
       },
       "rating": 5,
       "text": "Не первый год путешествуем с Лофт Трэвел. И каждый раз организация отдыха просто выше всех похвал. Порой кажется, что удовлетворить все наши пожелания невозможно, но Ирина и Елена справляются с этим на ура. Девочки всегда подбирают именно то, что нужно для идеального отпуска. С ними чувствуешь себя в полной безопасности, ведь они на связи в любое время суток.",
-      "published_at_text": "18 июня",
+      "published_at_text": "18 июня 2026",
       "published_at": "2026-06-18",
       "published_at_is_approximate": false,
       "date_precision": "exact",
       "first_seen_at": "2026-12-01T16:14:08.486Z",
-      "last_seen_at": "2026-12-01T16:14:08.486Z",
+      "last_seen_at": "2027-01-01T07:08:16.077Z",
       "source_url": "https://yandex.by/maps/org/loft_trevel/160356850970/reviews/?ll=27.518730%2C53.908686&z=17",
       "photos": [],
       "content_hash": "85d888a154e4f1d1f00391a4ea6ea8cd2a80bc4599a955370a1e54b7f60f5e82"
@@ -674,12 +695,12 @@
       },
       "rating": 5,
       "text": "Радует, что есть места, где к тебе прислушиваются, в loft travel волшебница моих путешествий Елена каждый раз прислушивалась к моим пожеланиям касательно отдыха и каждый раз мои ожидания совпадали с реальностью☀️ спасибо огромное",
-      "published_at_text": "18 июня",
+      "published_at_text": "18 июня 2026",
       "published_at": "2026-06-18",
       "published_at_is_approximate": false,
       "date_precision": "exact",
       "first_seen_at": "2026-08-15T16:59:30.205Z",
-      "last_seen_at": "2026-12-01T16:14:08.486Z",
+      "last_seen_at": "2027-01-01T07:08:16.077Z",
       "source_url": "https://yandex.by/maps/org/loft_trevel/160356850970/reviews/?ll=27.518730%2C53.908686&z=17",
       "photos": [
         {
@@ -712,6 +733,48 @@
     {
       "source": "yandex",
       "source_place_id": "160356850970",
+      "source_review_id": "fp_086dac3f16975c9faa95f808636837e6fef28e13e3cc6f8026a52886a5ff871c",
+      "author": {
+        "name": "Елена Бондаровец",
+        "avatar_url": null,
+        "profile_url": "https://yandex.by/maps/user/n455c5xe7q2gg49f70yquzn030"
+      },
+      "rating": 5,
+      "text": "Турагентств и турагентов много, а таких замечательный профессионалов очень мало! Второй раз с мужем бронируем тур именно здесь. Всегда подробно и грамотно проконсультируют, предложат лучшее и расскажут все как есть. Отдельное спасибо Елене…",
+      "published_at_text": "18 июня 2026",
+      "published_at": "2026-06-18",
+      "published_at_is_approximate": false,
+      "date_precision": "exact",
+      "first_seen_at": "2027-01-01T07:08:16.077Z",
+      "last_seen_at": "2027-01-01T07:08:16.077Z",
+      "source_url": "https://yandex.by/maps/org/loft_trevel/160356850970/reviews/?ll=27.518730%2C53.908686&z=17",
+      "photos": [],
+      "content_hash": "4979a48603202065759640546049fcb7e10b10e5cd8ded40cf34e206369f9979"
+    },
+    {
+      "source": "yandex",
+      "source_place_id": "160356850970",
+      "source_review_id": "fp_1f1f3fb55beccd88277ea37c68f327a8198c5adaf300adf5899a480277522b1b",
+      "author": {
+        "name": "Виктория Демидова",
+        "avatar_url": null,
+        "profile_url": "https://yandex.by/maps/user/a9a6rdr9wk8pbx3j3ar7gbjgbw"
+      },
+      "rating": 5,
+      "text": "Очень рада что попала именно в это агентство.Посещала еще несколько мест,но это в самое сердечко.Мой турагент-это Елена.Профессионал своего дела.Вся информация доносится четко,понятно.Досконально объясняет нюансы поездки,всегда на связи,укомплектовывает путешествие так,что остается только собрать чемодан.Учитывает все пожелания и подбирает тур исходя из вашего бюджета. Весь коллектив приветливый,дружелюбный,помогают советами если это необходимо. Довольна что ездила отдыхать именно через Лофт Тревел.Обязательно обращусь еще,потому что они классные!",
+      "published_at_text": "18 июня 2026",
+      "published_at": "2026-06-18",
+      "published_at_is_approximate": false,
+      "date_precision": "exact",
+      "first_seen_at": "2027-01-01T07:08:16.077Z",
+      "last_seen_at": "2027-01-01T07:08:16.077Z",
+      "source_url": "https://yandex.by/maps/org/loft_trevel/160356850970/reviews/?ll=27.518730%2C53.908686&z=17",
+      "photos": [],
+      "content_hash": "7267813b69ae23ec2618f6d291ea60d3e75a0e745b691978b1e8d40fab0c7aa0"
+    },
+    {
+      "source": "yandex",
+      "source_place_id": "160356850970",
       "source_review_id": "fp_5c388129c90d715a7c8aa06869258b7b21382be15fcd4dbcec2779b0a8c71520",
       "author": {
         "name": "Дарья Сказова",
@@ -720,36 +783,15 @@
       },
       "rating": 5,
       "text": "Очень интересный и красивый аккаунт в Инстаграме. Цены на туры в среднем сегменте ,неплохие варианты отелей, много вариантов отдыха. С удовольствием спланируем путешествие на следующий год в вашей компании. P.S аккаунт в Инстаграме: @loft_travel",
-      "published_at_text": "18 июня",
+      "published_at_text": "18 июня 2026",
       "published_at": "2026-06-18",
       "published_at_is_approximate": false,
       "date_precision": "exact",
       "first_seen_at": "2026-08-15T16:59:30.205Z",
-      "last_seen_at": "2026-12-01T16:14:08.486Z",
+      "last_seen_at": "2027-01-01T07:08:16.077Z",
       "source_url": "https://yandex.by/maps/org/loft_trevel/160356850970/reviews/?ll=27.518730%2C53.908686&z=17",
       "photos": [],
       "content_hash": "19acc9eae76b1cddcbabd6d2ae7413cf514363d56851b1e5eb98be8592ff3ef7"
-    },
-    {
-      "source": "yandex",
-      "source_place_id": "160356850970",
-      "source_review_id": "fp_6740aa9dcb2c8356416fd84d28a501523be6c2fe9aa82fce466ab79cfaa9b7eb",
-      "author": {
-        "name": "Виктория Демидова",
-        "avatar_url": null,
-        "profile_url": "https://yandex.by/maps/user/a9a6rdr9wk8pbx3j3ar7gbjgbw"
-      },
-      "rating": 5,
-      "text": "Очень рада что попала именно в это агентство.Посещала еще несколько мест,но это в самое сердечко.Мой турагент-это Елена.Профессионал своего дела.Вся информация доносится четко,понятно.Досконально объясняет нюансы поездки,всегда на связи,укомплектовывает…",
-      "published_at_text": "18 июня",
-      "published_at": "2026-06-18",
-      "published_at_is_approximate": false,
-      "date_precision": "exact",
-      "first_seen_at": "2026-09-19T04:45:35.463Z",
-      "last_seen_at": "2026-12-01T16:14:08.486Z",
-      "source_url": "https://yandex.by/maps/org/loft_trevel/160356850970/reviews/?ll=27.518730%2C53.908686&z=17",
-      "photos": [],
-      "content_hash": "cf4d08160a513b264bcad09aaedcd1f8c4afdb27f86095aa3a0a85a62511c08e"
     },
     {
       "source": "yandex",
@@ -762,12 +804,12 @@
       },
       "rating": 5,
       "text": "Отличное агентство, организовывали тур в Египет с Ириной, помогла выбрать хороший отель под наш запрос, так же хорошо ориентировалась в особенностях каждого отеля и в целом сетей отелей, никаких недочетов по туру и организации не было, отдыхом остались довольны 👍🏻",
-      "published_at_text": "18 июня",
+      "published_at_text": "18 июня 2026",
       "published_at": "2026-06-18",
       "published_at_is_approximate": false,
       "date_precision": "exact",
       "first_seen_at": "2026-08-15T16:59:30.205Z",
-      "last_seen_at": "2026-12-01T16:14:08.486Z",
+      "last_seen_at": "2027-01-01T07:08:16.077Z",
       "source_url": "https://yandex.by/maps/org/loft_trevel/160356850970/reviews/?ll=27.518730%2C53.908686&z=17",
       "photos": [],
       "content_hash": "c8755ec254ffbd3f6d0dd561d1e14fa877e3159db12f086b2cb5244cc7d4f540"
@@ -783,15 +825,36 @@
       },
       "rating": 5,
       "text": "Хочется поблагодарить Loft Travel и отдельное спасибо специалисту Елене за организацию путешествий нашей семьи! Спасибо за профессионализм, ответственность, помочь в выборе направления и отелей, корректные и ненавязчивые рекомендации, поддержку на протяжении всего отдыха!",
-      "published_at_text": "18 июня",
+      "published_at_text": "18 июня 2026",
       "published_at": "2026-06-18",
       "published_at_is_approximate": false,
       "date_precision": "exact",
       "first_seen_at": "2026-08-15T16:59:30.205Z",
-      "last_seen_at": "2026-12-01T16:14:08.486Z",
+      "last_seen_at": "2027-01-01T07:08:16.077Z",
       "source_url": "https://yandex.by/maps/org/loft_trevel/160356850970/reviews/?ll=27.518730%2C53.908686&z=17",
       "photos": [],
       "content_hash": "06251cccffe9cc6e078f3359e7568d378490290a9ca4bcef527a1b0ceee1b965"
+    },
+    {
+      "source": "yandex",
+      "source_place_id": "160356850970",
+      "source_review_id": "fp_921387150019ff8ca6f924f3ebf72624dfa7e1f0133e9475c3ed3e91849fe4b3",
+      "author": {
+        "name": "елена мальцева",
+        "avatar_url": null,
+        "profile_url": "https://yandex.by/maps/user/b639w25qj9nuyzv2grzkt718kr"
+      },
+      "rating": 5,
+      "text": "Оформила в этом году поездку с девочками из этой фирмы. Все чётко, конкретно, по делу. Я пришла уже почти с выбранным отелем, но мне всеравно были предложены другие варианты. Чётко озвучены возможные минусы и плюсы. Что для меня было важно, учитывая…",
+      "published_at_text": "18 июня 2026",
+      "published_at": "2026-06-18",
+      "published_at_is_approximate": false,
+      "date_precision": "exact",
+      "first_seen_at": "2027-01-01T07:08:16.077Z",
+      "last_seen_at": "2027-01-01T07:08:16.077Z",
+      "source_url": "https://yandex.by/maps/org/loft_trevel/160356850970/reviews/?ll=27.518730%2C53.908686&z=17",
+      "photos": [],
+      "content_hash": "ab66ccfeb935c85bd9147b1a2168828ba2ff1a3573b155d409cce00afdb9c64a"
     },
     {
       "source": "yandex",
@@ -804,12 +867,12 @@
       },
       "rating": 5,
       "text": "Огромная благодарность турагентству за наш отдых в Турции! Сопровождение было на высшем уровне) Был незабываемый и отличный отпуск) Уже ждём следующего в Египет)",
-      "published_at_text": "18 июня",
+      "published_at_text": "18 июня 2026",
       "published_at": "2026-06-18",
       "published_at_is_approximate": false,
       "date_precision": "exact",
       "first_seen_at": "2026-08-15T16:59:30.205Z",
-      "last_seen_at": "2026-12-01T16:14:08.486Z",
+      "last_seen_at": "2027-01-01T07:08:16.077Z",
       "source_url": "https://yandex.by/maps/org/loft_trevel/160356850970/reviews/?ll=27.518730%2C53.908686&z=17",
       "photos": [],
       "content_hash": "922fee8cf81cb734930cd5257e0b9031dc362d1a87688aef30debb9858e0e109"
@@ -825,12 +888,12 @@
       },
       "rating": 5,
       "text": "Супер профессиональный подход к делу! Летали с Лофтом во Вьетнам, Турцию, сейчас планируем Грузию. Всегда очень подробная обработка запроса и отличные варианты для выбора, документы вовремя, на связи круглосуточно с туристами. Спасибо за подход!",
-      "published_at_text": "18 июня",
+      "published_at_text": "18 июня 2026",
       "published_at": "2026-06-18",
       "published_at_is_approximate": false,
       "date_precision": "exact",
       "first_seen_at": "2026-08-15T16:59:30.205Z",
-      "last_seen_at": "2026-12-01T16:14:08.486Z",
+      "last_seen_at": "2027-01-01T07:08:16.077Z",
       "source_url": "https://yandex.by/maps/org/loft_trevel/160356850970/reviews/?ll=27.518730%2C53.908686&z=17",
       "photos": [],
       "content_hash": "ce6d2c493ca1658de7c6229bfae0c7266b9c6ece71bbf2966f88e6125d6452a9"
@@ -838,41 +901,20 @@
     {
       "source": "yandex",
       "source_place_id": "160356850970",
-      "source_review_id": "fp_c45c93137d3bbfc99b9b4455f9a749ddaeec019d25527f76a985c4d5afbfe124",
-      "author": {
-        "name": "Елена Бондаровец",
-        "avatar_url": null,
-        "profile_url": "https://yandex.by/maps/user/n455c5xe7q2gg49f70yquzn030"
-      },
-      "rating": 5,
-      "text": "Турагентств и турагентов много, а таких замечательный профессионалов очень мало! Второй раз с мужем бронируем тур именно здесь. Всегда подробно и грамотно проконсультируют, предложат лучшее и расскажут все как есть. Отдельное спасибо Елене 🫶 И в целом всему коллективу. Очень чувствуется любовь к своему делу и клиентам !",
-      "published_at_text": "18 июня",
-      "published_at": "2026-06-18",
-      "published_at_is_approximate": false,
-      "date_precision": "exact",
-      "first_seen_at": "2026-12-01T16:14:08.486Z",
-      "last_seen_at": "2026-12-01T16:14:08.486Z",
-      "source_url": "https://yandex.by/maps/org/loft_trevel/160356850970/reviews/?ll=27.518730%2C53.908686&z=17",
-      "photos": [],
-      "content_hash": "9f5b45080a3a030a4550863bf3263c0c66913635654029fa1d6e7245c4568a8b"
-    },
-    {
-      "source": "yandex",
-      "source_place_id": "160356850970",
-      "source_review_id": "fp_da740b5e2af526d971fc88ddf63a038aebfe6067152e375143a8c3b5bc64ae58",
+      "source_review_id": "fp_d732ba04634c9d0cc653552fd796b0666202081d6ed671c6e254078c7a24a0e2",
       "author": {
         "name": "ангелина запеко",
         "avatar_url": null,
         "profile_url": "https://yandex.by/maps/user/hdxbk3x052av1xrf8zacy0f60r"
       },
       "rating": 5,
-      "text": "Хочу выразить благодарность агентству Loft travel и лично менеджеру Виктории за наш отдых в Турции. Виктория подобрала тур с учетом всех наших пожеланий, всегда была на связи и отвечала на множество вопросов, все документы были подготовлены вовремя. А…",
-      "published_at_text": "18 июня",
+      "text": "Хочу выразить благодарность агентству Loft travel и лично менеджеру Виктории за наш отдых в Турции. Виктория подобрала тур с учетом всех наших пожеланий, всегда была на связи и отвечала на множество вопросов, все документы были подготовлены вовремя. А развлекательные наборы в самолет для маленьких путешественников- это отдельная забота. Если вы ищите тур агенство с которым можно быть спокойным, то вам сюда.",
+      "published_at_text": "18 июня 2026",
       "published_at": "2026-06-18",
       "published_at_is_approximate": false,
       "date_precision": "exact",
-      "first_seen_at": "2026-12-01T16:14:08.486Z",
-      "last_seen_at": "2026-12-01T16:14:08.486Z",
+      "first_seen_at": "2027-01-01T07:08:16.077Z",
+      "last_seen_at": "2027-01-01T07:08:16.077Z",
       "source_url": "https://yandex.by/maps/org/loft_trevel/160356850970/reviews/?ll=27.518730%2C53.908686&z=17",
       "photos": [
         {
@@ -900,28 +942,7 @@
           "mime_type": "image/webp"
         }
       ],
-      "content_hash": "645d74ef1c43847e777fc4d007ba9faf155cbd6f56d804bdbfccbb97208f4325"
-    },
-    {
-      "source": "yandex",
-      "source_place_id": "160356850970",
-      "source_review_id": "fp_e9fca69217a7ec309d167a165f20fb3a72ed0d0d9135f55ff3838f583b3abcbe",
-      "author": {
-        "name": "елена мальцева",
-        "avatar_url": null,
-        "profile_url": "https://yandex.by/maps/user/b639w25qj9nuyzv2grzkt718kr"
-      },
-      "rating": 5,
-      "text": "Оформила в этом году поездку с девочками из этой фирмы. Все чётко, конкретно, по делу. Я пришла уже почти с выбранным отелем, но мне всеравно были предложены другие варианты. Чётко озвучены возможные минусы и плюсы. Что для меня было важно, учитывая негативный опыт, чтобы документы были оформлены правильно без ошибок, я хочу улететь тогда когда хочу, так вот здесь я ушла с уверенностью и спокойствием. Более того , агентство не пропало до вылета, напоминают о важных моментах в мессенджерах, меня действительно сопровождают. Очень приятно.",
-      "published_at_text": "18 июня",
-      "published_at": "2026-06-18",
-      "published_at_is_approximate": false,
-      "date_precision": "exact",
-      "first_seen_at": "2026-09-19T04:45:35.463Z",
-      "last_seen_at": "2026-12-01T16:14:08.486Z",
-      "source_url": "https://yandex.by/maps/org/loft_trevel/160356850970/reviews/?ll=27.518730%2C53.908686&z=17",
-      "photos": [],
-      "content_hash": "b15f5b2b881678822b519aef86deaf979ccf2e9d3e04006461e0500ab05caa02"
+      "content_hash": "9cbf62db384e744d5c3f42b5d718b1436f4c78bebf9d1fbdcd0a5f88fe04dc9e"
     },
     {
       "source": "yandex",
@@ -934,12 +955,12 @@
       },
       "rating": 5,
       "text": "Ездила от Лофт Тревел впервые в Италию! Только положительные эмоции, прекрасное внимательное сопровождение от менеджера Ирины Дранчук! Благодаря позитивному первому опыту теперь без проблем езжу в Италию сама, а в лофт тревел прихожу за Египтом и другими странами🥰",
-      "published_at_text": "18 июня",
+      "published_at_text": "18 июня 2026",
       "published_at": "2026-06-18",
       "published_at_is_approximate": false,
       "date_precision": "exact",
       "first_seen_at": "2026-08-15T16:59:30.205Z",
-      "last_seen_at": "2026-12-01T16:14:08.486Z",
+      "last_seen_at": "2027-01-01T07:08:16.077Z",
       "source_url": "https://yandex.by/maps/org/loft_trevel/160356850970/reviews/?ll=27.518730%2C53.908686&z=17",
       "photos": [
         {
@@ -988,12 +1009,12 @@
       },
       "rating": 5,
       "text": "У этом году уже наверно 7 или 8 раз отдыхаем через Лофт тревел. Оч нравится индивидуальный сервис и постоянная поддержка специалистов на каждом этапе путешествия от покупки тура до возвращения домой!",
-      "published_at_text": "18 июня",
+      "published_at_text": "18 июня 2026",
       "published_at": "2026-06-18",
       "published_at_is_approximate": false,
       "date_precision": "exact",
       "first_seen_at": "2026-08-15T16:59:30.205Z",
-      "last_seen_at": "2026-12-01T16:14:08.486Z",
+      "last_seen_at": "2027-01-01T07:08:16.077Z",
       "source_url": "https://yandex.by/maps/org/loft_trevel/160356850970/reviews/?ll=27.518730%2C53.908686&z=17",
       "photos": [],
       "content_hash": "8381e0a16e435af9ae592ab2a50895de57ce037d9de6aba5d84b7384bc9faa5a"
@@ -1009,12 +1030,12 @@
       },
       "rating": 5,
       "text": "Замечательная команда! В отдельности хочу поблагодарить Ирину! Всегда была на связи, помогала с решением любого вопроса. Отдых прошел замечательно! Будем обращаться ещё.",
-      "published_at_text": "17 июня",
+      "published_at_text": "17 июня 2026",
       "published_at": "2026-06-17",
       "published_at_is_approximate": false,
       "date_precision": "exact",
       "first_seen_at": "2026-08-15T16:59:30.205Z",
-      "last_seen_at": "2026-12-01T16:14:08.486Z",
+      "last_seen_at": "2027-01-01T07:08:16.077Z",
       "source_url": "https://yandex.by/maps/org/loft_trevel/160356850970/reviews/?ll=27.518730%2C53.908686&z=17",
       "photos": [],
       "content_hash": "87747dabd46614a7a685a35c2d998cf8aaa45e35f5468c0e048574d928486b5f"
@@ -1030,12 +1051,12 @@
       },
       "rating": 5,
       "text": "Лучшее агентство для нашей семьи, менеджер Екатерина всё подробно расскажет и посоветует идеальный вариант под ваш запрос.Всем рекомендую обращаться за организацией идеального отдыха ,не пожалеете.",
-      "published_at_text": "17 июня",
+      "published_at_text": "17 июня 2026",
       "published_at": "2026-06-17",
       "published_at_is_approximate": false,
       "date_precision": "exact",
       "first_seen_at": "2026-08-15T16:59:30.205Z",
-      "last_seen_at": "2026-12-01T16:14:08.486Z",
+      "last_seen_at": "2027-01-01T07:08:16.077Z",
       "source_url": "https://yandex.by/maps/org/loft_trevel/160356850970/reviews/?ll=27.518730%2C53.908686&z=17",
       "photos": [],
       "content_hash": "e95cc11fe4d9f5b8e6d57dabbe1bb988201f5699d41456530e4a0a8555e57794"
@@ -1051,36 +1072,15 @@
       },
       "rating": 5,
       "text": "Я очень и очень благодарна Елене за помощь в выборе тура, ответы на все мои вопросы, участие и заботу)",
-      "published_at_text": "17 июня",
+      "published_at_text": "17 июня 2026",
       "published_at": "2026-06-17",
       "published_at_is_approximate": false,
       "date_precision": "exact",
       "first_seen_at": "2026-08-15T16:59:30.205Z",
-      "last_seen_at": "2026-12-01T16:14:08.486Z",
+      "last_seen_at": "2027-01-01T07:08:16.077Z",
       "source_url": "https://yandex.by/maps/org/loft_trevel/160356850970/reviews/?ll=27.518730%2C53.908686&z=17",
       "photos": [],
       "content_hash": "6e22be4298809f5e18f05914346b029ac565e8a8c60c74701c89482ba4e1cace"
-    },
-    {
-      "source": "yandex",
-      "source_place_id": "160356850970",
-      "source_review_id": "fp_522b0e34f981d08f419e13f12c661f327fb7d56398256ff413bbbff48972704e",
-      "author": {
-        "name": "Анастасия Белько ❤️",
-        "avatar_url": null,
-        "profile_url": "https://yandex.by/maps/user/7xd1e9hfmz7m7w5k6f848kb7x8"
-      },
-      "rating": 5,
-      "text": "Хотим поблагодарить компанию «Лофт Тревел» и лично нашего менеджера Ирину за организацию чудесного отдыха в Египте! С самого начала Ирина проявила себя как настоящий профессионал: очень внимательно выслушала все наши пожелания, предложила отличные варианты отелей и помогла выбрать именно тот, который подошел нам на 100%. Мы чувствовали поддержку на каждом этапе — от оформления документов до самого вылета. Отпуск прошел великолепно, всё было организовано четко и без заминок. Нам всё безумно понравилось! Если вы хотите быть уверены в своем отдыхе, очень рекомендуем обращаться в их компанию . Теперь за путешествиями — только в «Лофт Тревел»! ❤️ В этом году летим уже в Турцию…! ✈️🌊",
-      "published_at_text": "17 июня",
-      "published_at": "2026-06-17",
-      "published_at_is_approximate": false,
-      "date_precision": "exact",
-      "first_seen_at": "2026-09-02T00:39:21.959Z",
-      "last_seen_at": "2026-12-01T16:14:08.486Z",
-      "source_url": "https://yandex.by/maps/org/loft_trevel/160356850970/reviews/?ll=27.518730%2C53.908686&z=17",
-      "photos": [],
-      "content_hash": "dc5055439281fa536b9e56e6be32158d730bca528c20bd63778baf1a07e90320"
     },
     {
       "source": "yandex",
@@ -1093,12 +1093,12 @@
       },
       "rating": 5,
       "text": "Отдыхаем с эти великолепным агенством во второй раз. Очень довольны качеством отдыха. Отдельное спасибо Екатерине за помощь в подборе тура. Учли все наши пожелания.",
-      "published_at_text": "17 июня",
+      "published_at_text": "17 июня 2026",
       "published_at": "2026-06-17",
       "published_at_is_approximate": false,
       "date_precision": "exact",
       "first_seen_at": "2026-08-15T16:59:30.205Z",
-      "last_seen_at": "2026-12-01T16:14:08.486Z",
+      "last_seen_at": "2027-01-01T07:08:16.077Z",
       "source_url": "https://yandex.by/maps/org/loft_trevel/160356850970/reviews/?ll=27.518730%2C53.908686&z=17",
       "photos": [],
       "content_hash": "d2446fed01fdc0c44cd282ac1022372c3cfae6311c1cd9099093a64d8a50259d"
@@ -1114,12 +1114,12 @@
       },
       "rating": 5,
       "text": "Лофт Трэвел — вы лучшие! 😍 Сначала подписался на их Instagram и просто кайфовал от контента: всё очень стильно, информативно, без лишней воды и с классным визуалом. Сразу видно, что команда горит своим делом. ​Когда дело дошло до бронирования, я окончательно влюбился в это агентство. Клиентоориентированность просто топ! Такого внимательного отношения к деталям и моим пожеланиям я давно не встречал. Менеджеры невероятно чуткие, вежливые и терпеливые, ведут тебя за ручку от начала и до конца поездки. Сервис превзошёл все ожидания. Спасибо за крутой отпуск, теперь я ваш постоянный клиент! Настоящие профессионалы! 🚀",
-      "published_at_text": "17 июня",
+      "published_at_text": "17 июня 2026",
       "published_at": "2026-06-17",
       "published_at_is_approximate": false,
       "date_precision": "exact",
       "first_seen_at": "2026-12-01T16:14:08.486Z",
-      "last_seen_at": "2026-12-01T16:14:08.486Z",
+      "last_seen_at": "2027-01-01T07:08:16.077Z",
       "source_url": "https://yandex.by/maps/org/loft_trevel/160356850970/reviews/?ll=27.518730%2C53.908686&z=17",
       "photos": [
         {
@@ -1152,12 +1152,12 @@
       },
       "rating": 5,
       "text": "Во второй раз обращаемся к Ирине в Loft travel. Очень отзывчивый и душевный специалист, расскажет всё как есть, в сравнении порекомендует где лучше, а где хуже, учтет все запросы) Спасибо за организованные туры 🤍",
-      "published_at_text": "17 июня",
+      "published_at_text": "17 июня 2026",
       "published_at": "2026-06-17",
       "published_at_is_approximate": false,
       "date_precision": "exact",
       "first_seen_at": "2026-08-15T16:59:30.205Z",
-      "last_seen_at": "2026-12-01T16:14:08.486Z",
+      "last_seen_at": "2027-01-01T07:08:16.077Z",
       "source_url": "https://yandex.by/maps/org/loft_trevel/160356850970/reviews/?ll=27.518730%2C53.908686&z=17",
       "photos": [],
       "content_hash": "c2d0d42da251a47b2624fd6661860b4847f18922c570a6fb9e3b70ffee701c75"
@@ -1173,12 +1173,12 @@
       },
       "rating": 5,
       "text": "Повезло с Ириной из лофт Трэвел. Уже третий год летаем на отдых только с её помощью. Очень внимательная к нашим запросам и пожеланиям. Всегда приятная коммуникация. Спасибо за ваш профессионализм.",
-      "published_at_text": "17 июня",
+      "published_at_text": "17 июня 2026",
       "published_at": "2026-06-17",
       "published_at_is_approximate": false,
       "date_precision": "exact",
       "first_seen_at": "2026-08-15T16:59:30.205Z",
-      "last_seen_at": "2026-12-01T16:14:08.486Z",
+      "last_seen_at": "2027-01-01T07:08:16.077Z",
       "source_url": "https://yandex.by/maps/org/loft_trevel/160356850970/reviews/?ll=27.518730%2C53.908686&z=17",
       "photos": [
         {
@@ -1203,15 +1203,36 @@
       },
       "rating": 5,
       "text": "Помогли подобрать тур по всем нашим многочисленным нюансам, активно участвовали в выборе. В общении было комфортно. Быстро реагировали в чате.",
-      "published_at_text": "17 июня",
+      "published_at_text": "17 июня 2026",
       "published_at": "2026-06-17",
       "published_at_is_approximate": false,
       "date_precision": "exact",
       "first_seen_at": "2026-08-15T16:59:30.205Z",
-      "last_seen_at": "2026-12-01T16:14:08.486Z",
+      "last_seen_at": "2027-01-01T07:08:16.077Z",
       "source_url": "https://yandex.by/maps/org/loft_trevel/160356850970/reviews/?ll=27.518730%2C53.908686&z=17",
       "photos": [],
       "content_hash": "2f3cae7be70c012c769f1413ddd66a65099ca4f53847fbe9acf885d8b7329439"
+    },
+    {
+      "source": "yandex",
+      "source_place_id": "160356850970",
+      "source_review_id": "fp_ac6b432a982db2a8574e37610ac5316872f805a6dc562884d3f4236666555963",
+      "author": {
+        "name": "Анастасия Белько ❤️",
+        "avatar_url": null,
+        "profile_url": "https://yandex.by/maps/user/7xd1e9hfmz7m7w5k6f848kb7x8"
+      },
+      "rating": 5,
+      "text": "Хотим поблагодарить компанию «Лофт Тревел» и лично нашего менеджера Ирину за организацию чудесного отдыха в Египте! С самого начала Ирина проявила себя как настоящий профессионал:…",
+      "published_at_text": "17 июня 2026",
+      "published_at": "2026-06-17",
+      "published_at_is_approximate": false,
+      "date_precision": "exact",
+      "first_seen_at": "2027-01-01T07:08:16.077Z",
+      "last_seen_at": "2027-01-01T07:08:16.077Z",
+      "source_url": "https://yandex.by/maps/org/loft_trevel/160356850970/reviews/?ll=27.518730%2C53.908686&z=17",
+      "photos": [],
+      "content_hash": "7ea890c525b04666ff8154c9aee2e35382ff3c620433f59d02d2790d4873a957"
     },
     {
       "source": "yandex",
@@ -1224,12 +1245,12 @@
       },
       "rating": 5,
       "text": "Неделю назад летали на отдых туром Лофт Трэвел. Учли все пожелания и помогли с нестандартным запросом. Елена была всегда на связи в будний и выходные, помогала решить все вопросы. Путешествие прошло без заминок, отдых очень понравился! Уже думаем над следующим. Спасибо 🫶",
-      "published_at_text": "17 июня",
+      "published_at_text": "17 июня 2026",
       "published_at": "2026-06-17",
       "published_at_is_approximate": false,
       "date_precision": "exact",
       "first_seen_at": "2026-08-15T16:59:30.205Z",
-      "last_seen_at": "2026-12-01T16:14:08.486Z",
+      "last_seen_at": "2027-01-01T07:08:16.077Z",
       "source_url": "https://yandex.by/maps/org/loft_trevel/160356850970/reviews/?ll=27.518730%2C53.908686&z=17",
       "photos": [
         {
@@ -1262,12 +1283,12 @@
       },
       "rating": 5,
       "text": "Летаем отдыхать с этой компанией с 2019 года. Смело рекомендуем всем друзьям и знакомым. Девушки очень приятные, постоянно на связи: как до отдыха, так и во время. Для деток в самолет собирают очень приятные подарки, которые действительно завлекают малышей.",
-      "published_at_text": "17 июня",
+      "published_at_text": "17 июня 2026",
       "published_at": "2026-06-17",
       "published_at_is_approximate": false,
       "date_precision": "exact",
       "first_seen_at": "2026-08-15T16:59:30.205Z",
-      "last_seen_at": "2026-12-01T16:14:08.486Z",
+      "last_seen_at": "2027-01-01T07:08:16.077Z",
       "source_url": "https://yandex.by/maps/org/loft_trevel/160356850970/reviews/?ll=27.518730%2C53.908686&z=17",
       "photos": [],
       "content_hash": "7db976059a2b177b40bcb6a406139b0e739f4843cb9a5bb86f39348e9f84ba0b"
@@ -1275,20 +1296,20 @@
     {
       "source": "yandex",
       "source_place_id": "160356850970",
-      "source_review_id": "fp_075fa55709f91b5df33468c91c8974c2fdbad9cce9d6301436c663c8fe8271fd",
+      "source_review_id": "fp_92888a31c5fc9ba3177e2487a52ece8c81663b3f331ed36deb18d5630351e474",
       "author": {
         "name": "Анна",
         "avatar_url": null,
         "profile_url": null
       },
       "rating": 5,
-      "text": "Спасибо Вашему турагентству за организованный отдых в Турции! Специалист Ирина выслушала все пожелания, а также учла найденный нами отель, составила подборку с ценами под наш бюджет. Отмечу, что цены очень приятные. Ирина подробно отвечала на все наши вопросы по отелям. Мы выбрали Sealife Buket 5* и остались довольны отдыхом. По организации отдыха вообще нет вопросов, все четко и в сроки. Очень удобно, что можно решать вопросы удаленно. Рекомендуем!",
-      "published_at_text": "18 мая",
+      "text": "Спасибо Вашему турагентству за организованный отдых в Турции! Специалист Ирина выслушала все пожелания, а также учла найденный нами отель, составила подборку с ценами под наш бюджет. Отмечу, что цены очень приятные. Ирина подробно отвечала на все наши вопросы по…",
+      "published_at_text": "18 мая 2026",
       "published_at": "2026-05-18",
       "published_at_is_approximate": false,
       "date_precision": "exact",
-      "first_seen_at": "2026-09-08T00:42:50.107Z",
-      "last_seen_at": "2026-12-01T16:14:08.486Z",
+      "first_seen_at": "2027-01-01T07:08:16.077Z",
+      "last_seen_at": "2027-01-01T07:08:16.077Z",
       "source_url": "https://yandex.by/maps/org/loft_trevel/160356850970/reviews/?ll=27.518730%2C53.908686&z=17",
       "photos": [
         {
@@ -1324,25 +1345,25 @@
           "mime_type": "image/webp"
         }
       ],
-      "content_hash": "ecdd1b12177da6d7c21ba0449fa5d31d8d3eb623cc3a343e376691b5b0d116b5"
+      "content_hash": "298fd76349e54e298a228bb9750313223e9307c29481b855571b3ea6da316c10"
     },
     {
       "source": "yandex",
       "source_place_id": "160356850970",
-      "source_review_id": "fp_2a6ad00dcdd9c82b24f04d272132d5799b3fe88edde80662cdc7ff05a6140aef",
+      "source_review_id": "fp_5b0ffeafb37b1fbbb1fdd6f62b101db50444a38f24ace675020df92862ba6689",
       "author": {
         "name": "Елена Гутман",
         "avatar_url": null,
         "profile_url": "https://yandex.by/maps/user/8z07hu1xryaed92ghx9qx3m3dw"
       },
       "rating": 5,
-      "text": "Искренне благодарю Лофт Трэвел в лице Слабухо Ирины за профессиональную работу, за отличную организацию, поддержку и внимательное отношение. С легкой руки Ирины мы отдыхаем уже много лет по разным направлениям. И всегда я уверена, что в любой ситуации она будет рядом, и не смотря на форсмажор, как турагент будет на моей стороне. В наше время это дорогого стоит!!! От души желаю компании и вам лично процветания, финансового благополучия и благодарных клиентов!❤️",
-      "published_at_text": "6 февраля",
+      "text": "Искренне благодарю Лофт Трэвел в лице Слабухо Ирины за профессиональную работу, за отличную организацию, поддержку и внимательное отношение. С легкой руки Ирины мы отдыхаем уже много лет по разным направлениям. И всегда я уверена, что в любой ситуации…",
+      "published_at_text": "6 февраля 2026",
       "published_at": "2026-02-06",
       "published_at_is_approximate": false,
       "date_precision": "exact",
-      "first_seen_at": "2026-09-19T04:45:35.463Z",
-      "last_seen_at": "2026-12-01T16:14:08.486Z",
+      "first_seen_at": "2027-01-01T07:08:16.077Z",
+      "last_seen_at": "2027-01-01T07:08:16.077Z",
       "source_url": "https://yandex.by/maps/org/loft_trevel/160356850970/reviews/?ll=27.518730%2C53.908686&z=17",
       "photos": [
         {
@@ -1378,7 +1399,7 @@
           "mime_type": "image/webp"
         }
       ],
-      "content_hash": "7766cb46091662702dadb46dce014cd2e60bf45fc3943a9e86e6063ab4661089"
+      "content_hash": "e4f08aec1b30224e138c3f8f5e278e2bd1cf02f9b60fd592e13d19fe7d945d38"
     },
     {
       "source": "yandex",
@@ -1391,12 +1412,12 @@
       },
       "rating": 5,
       "text": "Летали в декабре 2025г в Шри Ланку от турагента Екатерины. Прекрасный опыт, начиная от помощи Екатерины в выборе направления, детальном разъяснении всех моментов тура, до поддержки в течение самой поездки. Приятно иметь дело с агентом, чувствуя его заботу о своих туристах",
-      "published_at_text": "27 января",
+      "published_at_text": "27 января 2026",
       "published_at": "2026-01-27",
       "published_at_is_approximate": false,
       "date_precision": "exact",
       "first_seen_at": "2026-08-15T16:59:30.205Z",
-      "last_seen_at": "2026-12-01T16:14:08.486Z",
+      "last_seen_at": "2027-01-01T07:08:16.077Z",
       "source_url": "https://yandex.by/maps/org/loft_trevel/160356850970/reviews/?ll=27.518730%2C53.908686&z=17",
       "photos": [],
       "content_hash": "805c8d4cfa2500f2c185c7733d5a2d4ac67b53e51310d71d59ced5134d39c6b8"
@@ -1404,23 +1425,23 @@
     {
       "source": "yandex",
       "source_place_id": "160356850970",
-      "source_review_id": "fp_5d38cbbc21363b107fe11fea83f8d379979d0551d22d6f843f6f8c46432ff6fa",
+      "source_review_id": "fp_ff42c263f815d0e007f18d7c63a71442f5a04798bec54b0d6024dfca2e9dacf8",
       "author": {
         "name": "Анастасия Ч.",
         "avatar_url": null,
         "profile_url": "https://yandex.by/maps/user/24qbtb7m3k0ukp5kgcyf4q2jb8"
       },
       "rating": 5,
-      "text": "В компании работают прекрасные специалисты! Очень подробно рассказали про несколько стран (Вьетнам, Китай, ОАЭ), указали на нюансы, которые и в голову не приходили) и так помогли определиться с направлением, уточнили все пожелания) Оформление тура официально,…",
-      "published_at_text": "20 января",
+      "text": "В компании работают прекрасные специалисты! Очень подробно рассказали про несколько стран (Вьетнам, Китай, ОАЭ), указали на нюансы, которые и в голову не приходили) и так помогли определиться с направлением, уточнили все пожелания) Оформление тура официально, договор. Перед поездкой провели подробный инструктаж, во время отдыха тоже отвечали на наши вопросы, а после - поинтересовались впечатлениями, приятно😊 Спасибо, девушки, мы отлично отдохнули в отличном отеле благодаря вам!",
+      "published_at_text": "20 января 2026",
       "published_at": "2026-01-20",
       "published_at_is_approximate": false,
       "date_precision": "exact",
-      "first_seen_at": "2026-09-08T00:42:50.107Z",
-      "last_seen_at": "2026-12-01T16:14:08.486Z",
+      "first_seen_at": "2027-01-01T07:08:16.077Z",
+      "last_seen_at": "2027-01-01T07:08:16.077Z",
       "source_url": "https://yandex.by/maps/org/loft_trevel/160356850970/reviews/?ll=27.518730%2C53.908686&z=17",
       "photos": [],
-      "content_hash": "f619e02584d763f23d3b07d940a26d8484b462bb25258f81c25a7f1e6ccdef17"
+      "content_hash": "f25309db4911132a74b84ac436abf9749ac440279887d3bcaaab8a8881ad02d0"
     },
     {
       "source": "yandex",
@@ -1433,12 +1454,12 @@
       },
       "rating": 5,
       "text": "Хочу поблагодарить девушек из Лофт трэвел за + 2 страны в копилку моих воспоминаний. Дважды летала отдыхать благодаря им, учитывали все пожелания (их было немало, и так уж вышло, что постоянно менялись - мы меняли направление отдыха, город вылета, продолжительность и даже…",
-      "published_at_text": "15 января",
+      "published_at_text": "15 января 2026",
       "published_at": "2026-01-15",
       "published_at_is_approximate": false,
       "date_precision": "exact",
       "first_seen_at": "2026-12-01T16:14:08.486Z",
-      "last_seen_at": "2026-12-01T16:14:08.486Z",
+      "last_seen_at": "2027-01-01T07:08:16.077Z",
       "source_url": "https://yandex.by/maps/org/loft_trevel/160356850970/reviews/?ll=27.518730%2C53.908686&z=17",
       "photos": [
         {
@@ -1471,41 +1492,41 @@
     {
       "source": "yandex",
       "source_place_id": "160356850970",
-      "source_review_id": "fp_3574fcbb8763d5dd084c6f998ba616db7abcb4357561e2fb8f0ea2c6486ae064",
+      "source_review_id": "fp_b50c0d74c26acaa43767d33ee42b10eb4f0ecc36dc87a73de0818514db44556d",
       "author": {
         "name": "Андрей М.",
         "avatar_url": null,
         "profile_url": "https://yandex.by/maps/user/h5gwr2mvk2frtgjbadxfbahdgr"
       },
       "rating": 1,
-      "text": "Хочу написать негативный отзыв. Заказали путёвку в Китай . Нам попался менеджер который не знает по Китаю ничего ( она сама нам так и сказала). Менеджера интересовали только денежные средства, и никакой информации . На вопросы нас интересующие внятного ответа не было !!…",
-      "published_at_text": "6 января",
+      "text": "Хочу написать негативный отзыв. Заказали путёвку в Китай . Нам попался менеджер который не знает по Китаю ничего ( она сама нам так и сказала). Менеджера интересовали только денежные средства, и никакой информации . На вопросы нас интересующие внятного ответа не было !! В душе остались только разочарование! Хотелось бы получать достойный сервис за то, что платишь.",
+      "published_at_text": "6 января 2026",
       "published_at": "2026-01-06",
       "published_at_is_approximate": false,
       "date_precision": "exact",
-      "first_seen_at": "2026-12-01T16:14:08.486Z",
-      "last_seen_at": "2026-12-01T16:14:08.486Z",
+      "first_seen_at": "2027-01-01T07:08:16.077Z",
+      "last_seen_at": "2027-01-01T07:08:16.077Z",
       "source_url": "https://yandex.by/maps/org/loft_trevel/160356850970/reviews/?ll=27.518730%2C53.908686&z=17",
       "photos": [],
-      "content_hash": "514d358b4a68525613a384838f288d33d2df195518d6a8dbee52bb6097d700cf"
+      "content_hash": "6f410f17f3150858a36a72b40a172834d191549576b2b58512981b6647a752c3"
     },
     {
       "source": "yandex",
       "source_place_id": "160356850970",
-      "source_review_id": "fp_46fbf0098d24dcb5f33ff5feeb2d3ffa5061ff11867767c9729c16063fcff689",
+      "source_review_id": "fp_4691cbb9a32c6a64f76a97ff663aed33e662adca27d4617867db77d6dd910f8f",
       "author": {
         "name": "Валентина К.",
         "avatar_url": null,
         "profile_url": "https://yandex.by/maps/user/wa7vaw1p5u3etm5mv66xb9jw1g"
       },
       "rating": 5,
-      "text": "Отдыхаю с Лофт Трэвел уже 3й год. И каждый раз всё четко, по делу, согласно моему запросу. Благодарю менеджера Викторию Климович за помощь в выборе нашего февральского тура на Шри-Ланку. В ситуации, когда у нас случился овербукинг в отеле, она была на связи, помогала…",
+      "text": "Отдыхаю с Лофт Трэвел уже 3й год. И каждый раз всё четко, по делу, согласно моему запросу. Благодарю менеджера Викторию Климович за помощь в выборе нашего февральского тура на Шри-Ланку. В ситуации, когда у нас случился овербукинг в отеле, она была на связи, помогала решить этот вопрос. В итоге мы получили отель даже лучше забронированного! И всегда предложат вкусный кофе в офисе👍🏻 Обязательно вернемся к вам снова🫶🏻 мы нашли своё турагентство!",
       "published_at_text": "25 августа 2025",
       "published_at": "2025-08-25",
       "published_at_is_approximate": false,
       "date_precision": "exact",
-      "first_seen_at": "2026-09-19T04:45:35.463Z",
-      "last_seen_at": "2026-12-01T16:14:08.486Z",
+      "first_seen_at": "2027-01-01T07:08:16.077Z",
+      "last_seen_at": "2027-01-01T07:08:16.077Z",
       "source_url": "https://yandex.by/maps/org/loft_trevel/160356850970/reviews/?ll=27.518730%2C53.908686&z=17",
       "photos": [
         {
@@ -1541,25 +1562,25 @@
           "mime_type": "image/webp"
         }
       ],
-      "content_hash": "d4c520b18a725b9a15ef72321c365e7362bc8f9c277741397c12da7f98fcfbca"
+      "content_hash": "b5bfd1731b0ab855e8fa3b0366a04aa180a496260e9f70e58d7c2f83f4b6ce39"
     },
     {
       "source": "yandex",
       "source_place_id": "160356850970",
-      "source_review_id": "fp_eb3c004c4e888f42e6c232782b7794064f8b873db3277cc1d33e07206af8efd4",
+      "source_review_id": "fp_40cff33a337a72d65f6adfd6543b50cd1ba1e0837b6619c3da889e8e046515a5",
       "author": {
         "name": "Богдан Ч.",
         "avatar_url": null,
         "profile_url": "https://yandex.by/maps/user/3m50qtbtaw134nnqvyzrfd75zc"
       },
       "rating": 5,
-      "text": "Хочу поблагодарить туристическую компанию Лофт Трэвел за отлично подобранный тур на Кубу! Всё прошло просто замечательно — от момента подбора тура до самого отдыха. Отдельное огромное спасибо Ирине за профессионализм, внимание к деталям и искреннюю заботу. Она учла все мои пожелания, помогла с оформлением документов и всегда была на связи, если возникали вопросы. Отдых получился незабываемым! Обязательно обращусь снова и буду рекомендовать друзьям.",
+      "text": "Хочу поблагодарить туристическую компанию Лофт Трэвел за отлично подобранный тур на Кубу! Всё прошло просто замечательно — от момента подбора тура до самого отдыха. Отдельное огромное спасибо Ирине за профессионализм, внимание к деталям и искреннюю заботу. Она учла…",
       "published_at_text": "29 июля 2025",
       "published_at": "2025-07-29",
       "published_at_is_approximate": false,
       "date_precision": "exact",
-      "first_seen_at": "2026-12-01T16:14:08.486Z",
-      "last_seen_at": "2026-12-01T16:14:08.486Z",
+      "first_seen_at": "2027-01-01T07:08:16.077Z",
+      "last_seen_at": "2027-01-01T07:08:16.077Z",
       "source_url": "https://yandex.by/maps/org/loft_trevel/160356850970/reviews/?ll=27.518730%2C53.908686&z=17",
       "photos": [
         {
@@ -1587,7 +1608,7 @@
           "mime_type": "image/webp"
         }
       ],
-      "content_hash": "f4cd1a712f1ad5d236b97960a27d2215d24cc09e7a0bf5d171be66555db32448"
+      "content_hash": "c6d6829f4e7fe7203d29e778c3ae9bc4d99fdc2d5850037ae897b27e3c982999"
     },
     {
       "source": "yandex",
@@ -1605,7 +1626,7 @@
       "published_at_is_approximate": false,
       "date_precision": "exact",
       "first_seen_at": "2026-08-15T16:59:30.205Z",
-      "last_seen_at": "2026-12-01T16:14:08.486Z",
+      "last_seen_at": "2027-01-01T07:08:16.077Z",
       "source_url": "https://yandex.by/maps/org/loft_trevel/160356850970/reviews/?ll=27.518730%2C53.908686&z=17",
       "photos": [],
       "content_hash": "b7d5a0334bb9800896a80b458d0fd9d924109dd7171594f168e5bd698e700066"
@@ -1626,7 +1647,7 @@
       "published_at_is_approximate": false,
       "date_precision": "exact",
       "first_seen_at": "2026-09-04T00:42:22.687Z",
-      "last_seen_at": "2026-12-01T16:14:08.486Z",
+      "last_seen_at": "2027-01-01T07:08:16.077Z",
       "source_url": "https://yandex.by/maps/org/loft_trevel/160356850970/reviews/?ll=27.518730%2C53.908686&z=17",
       "photos": [],
       "content_hash": "defe6408ac84b730bf3241de6adcf1d0d1fbc3b8fddbc6d76cd6a586ee9e97d3"

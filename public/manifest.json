@@ -1,11 +1,11 @@
 {
   "schema_version": "reviews.v1",
-  "generated_at": "2026-12-01T16:14:08.486Z",
-  "sha256": "209d563db2ce5633e1a9a607a9387aae3aca327389d63520cce7088e7594ada8",
-  "bytes": 100749,
+  "generated_at": "2027-01-01T07:08:16.077Z",
+  "sha256": "0db7976cab0bf6d1cd01400050dd449ad84722aa4500795bbbdd611e829926c9",
+  "bytes": 101718,
   "reviews": {
-    "total": 54,
-    "yandex": 54,
+    "total": 55,
+    "yandex": 55,
     "with_photos": 19
   }
 }
